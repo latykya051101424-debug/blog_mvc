@@ -20,6 +20,16 @@ class ComposerStaticInit0999d00e14453609cd63e8008f7061eb
         ),
     );
 
+    public static $prefixesPsr0 = array (
+        'P' =>
+        array (
+            'Parsedown' =>
+            array (
+                0 => __DIR__ . '/..' . '/erusev/parsedown',
+            ),
+        ),
+    );
+
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
@@ -29,6 +39,7 @@ class ComposerStaticInit0999d00e14453609cd63e8008f7061eb
         return \Closure::bind(function () use ($loader) {
             $loader->prefixLengthsPsr4 = ComposerStaticInit0999d00e14453609cd63e8008f7061eb::$prefixLengthsPsr4;
             $loader->prefixDirsPsr4 = ComposerStaticInit0999d00e14453609cd63e8008f7061eb::$prefixDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInit0999d00e14453609cd63e8008f7061eb::$prefixesPsr0;
             $loader->classMap = ComposerStaticInit0999d00e14453609cd63e8008f7061eb::$classMap;
 
         }, null, ClassLoader::class);

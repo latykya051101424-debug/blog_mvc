@@ -11,5 +11,7 @@
             "email": "latyk.ya0511.014.24@lntu.edu.ua"
         }
     ],
-    "require": {}
+    "require": {
+        "erusev/parsedown": "^1.8"
+    }
 }
